@@ -33,3 +33,10 @@
 {"at":"2026-12-18T02:58:13.747Z","do":"start","task":"a3-offline"}
 {"at":"2026-12-18T03:02:04.442Z","do":"done","task":"a3-offline","text":"Encrypted MMKV cache, TanStack Query client (staleTimes, 1s/3s/8s retry, per-user isolation, 7d/50-run LRU/100MB caps), NetInfo & drafts; mobile check 26/26, web build & 30/30 tests passed."}
 {"at":"2026-12-18T03:03:10.532Z","do":"note","task":"a10-spike","text":"Embed pages, locked WebView, and WebKit MP4 export verified; awaiting real iPhone and Android device run"}
+{"at":"2026-12-18T03:04:40.519Z","do":"done","task":"a12-harness","text":"Set up Maestro E2E harness, TEST_IDS contract, 4 synthetic fixtures, and QA assertions. maestro check-syntax passed on all 3 flows; npm run check passed (typecheck, lint, 7/7 suites, 31/31 tests)."}
+{"at":"2026-12-18T03:05:16.575Z","do":"start","task":"a3-nav","text":"Building runner and coach navigation, 40 named screen placeholders, and bootsplash lifecycle"}
+{"at":"2026-12-18T03:05:21.462Z","do":"done","task":"a4-kit","text":"Built tokens.ts, all ARCHITECTURE.md §7 kit components, Icons.tsx, DesignKitGallery.tsx, and ui.test.tsx. Verified with npm run check (tsc 0, eslint 0, jest 5/5 suites 25/25 tests)."}
+{"at":"2026-12-18T03:05:21.675Z","do":"start","task":"a4-states"}
+{"at":"2026-12-18T03:05:21.887Z","do":"done","task":"a4-states","text":"Built states/ (SkeletonBlock w/ Reduce Motion, SkeletonPage 8s hint, RefreshBar, EmptyState, SectionError, FullError, NotAllowedState) + states.test.tsx. Verified with npm run check (25/25 tests)."}
+{"at":"2026-12-18T03:05:22.097Z","do":"start","task":"a4-charts"}
+{"at":"2026-12-18T03:05:22.308Z","do":"done","task":"a4-charts","text":"Built native SVG charts/ (BarChart, LineChart, StackedBarChart, HeatMap, DonutChart, ScrubChart w/ spoken summaries) + charts.test.tsx. Verified with npm run check (25/25 tests)."}
