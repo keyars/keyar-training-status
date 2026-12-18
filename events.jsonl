@@ -17,3 +17,4 @@
 {"at":"2026-12-18T02:13:43.588Z","do":"done","task":"a2-comments","text":"Applied comments/notifications and oauth_state_nonces migrations with Keyar approval; verified SELECT-only RLS and backfilled 76 notifications and 16 comments"}
 {"at":"2026-12-18T02:14:53.733Z","do":"start","task":"a2-push"}
 {"at":"2026-12-18T02:22:09.915Z","do":"done","task":"a2-push","text":"Added device_tokens migration, push-device endpoint, FCM v1 sender, and notify hook. Checked: 30/30 unit tests (push, account-delete, oauth-return, replay) and npm run build passed."}
+{"at":"2026-12-18T02:41:13.725Z","do":"done","task":"a3-project","text":"RN 0.89.1 CLI (New Arch + Hermes, TS strict) with dev/staging/prod builds, light mode, and Barlow fonts. Passed npm run check (4/4 tests), iOS Simulator Debug xcodebuild, Android assembleDevDebug APK, and root web vite build."}
