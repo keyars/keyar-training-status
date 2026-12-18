@@ -27,3 +27,9 @@
 {"at":"2026-12-18T02:50:20.367Z","do":"start","task":"a3-data"}
 {"at":"2026-12-18T02:53:54.206Z","do":"done","task":"a11-ci","text":"Added mobile CI workflow, version sync and repo scan scripts, changelog, and src/version module. Verified npm run check (tsc, eslint, 19/19 jest tests), npm audit, YAML check, and repo scan clean."}
 {"at":"2026-12-18T02:55:33.467Z","do":"start","task":"a12-harness","text":"Setting up mobile unit test helpers, Maestro E2E flows, and synthetic test fixture plan"}
+{"at":"2026-12-18T02:55:43.512Z","do":"done","task":"a3-data","text":"Extracted src/api/core.js (zero browser globals), refactored src/api/real.js wrapper, built mobile supabase/api/viewOnly; jest data.test.ts 7/7 passed."}
+{"at":"2026-12-18T02:55:43.880Z","do":"start","task":"a3-auth"}
+{"at":"2026-12-18T02:58:13.232Z","do":"done","task":"a3-auth","text":"Implemented Keychain authStorage (AFTER_FIRST_UNLOCK_THIS_DEVICE_ONLY), iOS fresh-install Keychain wipe, foreground-only token auto-refresh, and strict ordered online/offline signOut; auth.test.ts 5/5 passed."}
+{"at":"2026-12-18T02:58:13.747Z","do":"start","task":"a3-offline"}
+{"at":"2026-12-18T03:02:04.442Z","do":"done","task":"a3-offline","text":"Encrypted MMKV cache, TanStack Query client (staleTimes, 1s/3s/8s retry, per-user isolation, 7d/50-run LRU/100MB caps), NetInfo & drafts; mobile check 26/26, web build & 30/30 tests passed."}
+{"at":"2026-12-18T03:03:10.532Z","do":"note","task":"a10-spike","text":"Embed pages, locked WebView, and WebKit MP4 export verified; awaiting real iPhone and Android device run"}
