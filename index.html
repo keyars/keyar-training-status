@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0B1726">
+<title>Keyar Training app: build status</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230145A2'/%3E%3Cpath d='M9 7v18M22 7 11 17l11 8' stroke='%23D9F24B' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&display=swap">
+<style>
+:root{--cobalt:#0145A2;--ink:#0B1726;--lime:#D9F24B;--ground:#EEF2F5;--white:#fff;--line:#D3DCE4;--muted:#4D5B6A;--teal:#02756F;--orange:#BE3F0C;--slate:#5B6B7C;--onink:#B4C1CF}
+*{box-sizing:border-box}body{margin:0;background:var(--ground);color:var(--ink);font:400 16px/1.45 Barlow,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.n{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;line-height:1.05;margin:0;font-variant-numeric:tabular-nums}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff;padding:28px 0 0}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}h1{font-size:40px;letter-spacing:-.01em}.tag{margin:6px 0 0;color:var(--onink)}
+.btns{display:flex;gap:8px}button{font:600 16px/1 Barlow,system-ui,sans-serif;cursor:pointer;border-radius:6px;min-height:44px;padding:0 16px;border:1.5px solid transparent;background:none;color:inherit}
+.lime{background:var(--lime);color:var(--ink)}.out{border-color:#50637A;color:#fff}button:focus-visible,summary:focus-visible{outline:3px solid #7FB0FF;outline-offset:2px}
+.score{display:grid;grid-template-columns:auto 1fr;gap:8px 28px;align-items:end;padding:26px 0 24px}.score .n{font-size:104px;line-height:.8;color:var(--lime);letter-spacing:-.02em}.score .n small{font-size:40px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px}.facts div{font-size:15px;color:var(--onink)}.facts b{display:block;font:600 28px/1 'Barlow Condensed',sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}nav button{flex:none;color:var(--onink);border-radius:6px 6px 0 0;min-height:48px}nav button[aria-selected=true]{background:var(--ground);color:var(--ink)}nav i{font-style:normal;margin-left:6px;padding:1px 7px;border-radius:3px;background:var(--lime);color:var(--ink);font-size:14px}
+main.w{padding:20px 20px 40px}.s{background:#fff;padding:22px 20px;margin-bottom:8px}.s>h2{font-size:26px;margin-bottom:14px}.hid{display:none}
+.need{border-left:6px solid var(--orange)}.q{padding:12px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0;padding-top:0}.q b{display:block}.sm{font-size:15px;color:var(--muted)}
+.bar{height:10px;background:#DCE4EB;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--cobalt)}.ph{display:grid;grid-template-columns:130px 1fr 64px;gap:12px;align-items:center;min-height:40px}.ph span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.t{display:inline-block;padding:3px 8px;border-radius:3px;font-size:14px;font-weight:600;line-height:1.25;color:#fff;background:var(--slate);white-space:nowrap}.t.working{background:var(--cobalt)}.t.waiting{background:var(--orange)}.t.done,.t.checked,.t.live{background:var(--teal)}.t.built{background:#fff;color:var(--teal);box-shadow:inset 0 0 0 1.5px var(--teal)}.t.queued{background:#E1E8EE;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:8px;align-items:start}.c{background:#fff;padding:18px;display:flex;flex-direction:column;gap:12px}.c .h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.c h3{font-size:24px}.c p{margin:0}
+.doing{border-left:4px solid var(--cobalt);padding-left:10px}.ask{border-left:4px solid var(--orange);padding-left:10px}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--cobalt)}ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:9px 0;border-top:1px solid var(--line)}li .sm{grid-column:1/-1;overflow-wrap:anywhere}
+.f{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.f button{background:#fff;border-color:var(--line)}.f button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.day{border-top:1px solid var(--line);padding:14px 0}.day:first-of-type{border-top:0;padding-top:0}.hrs{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;height:72px;margin:10px 0 4px}.hrs div{display:flex;flex-direction:column;justify-content:flex-end;background:var(--ground)}.hrs i{display:block}.ax{display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;color:var(--muted);margin-bottom:12px}.key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+.log{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.log:first-of-type{border-top:0}
+footer.w{color:var(--muted);font-size:15px;padding-bottom:40px}.err{background:var(--orange);color:#fff;padding:12px 0}
+@media(max-width:600px){h1{font-size:32px}.score{grid-template-columns:1fr;gap:20px}.score .n{font-size:88px}.ph{grid-template-columns:92px 1fr 52px}.log{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <div class="top"><div><h1 id="name">Keyar Training mobile app</h1><p class="tag" id="tag"></p></div><div class="btns"><button class="lime" id="share">Share link</button><button class="out" id="refresh">Refresh</button></div></div>
+ <div class="score"><div class="n"><span id="pct">–</span><small>%</small></div><div class="facts" id="facts"></div></div>
+ <nav role="tablist" id="tabs"></nav>
+</div></header>
+<div class="err hid" id="err" role="alert"><div class="w"></div></div>
+<main class="w" id="main" aria-live="off"><div class="s">Loading the status…</div></main>
+<footer class="w"><span id="upd"></span> This page refreshes every minute while it is open. It shows progress only, never runners’ data.</footer>
+<script>
+const $=(i)=>document.getElementById(i),esc=(s)=>String(s??'').replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const WORD={working:'Working',waiting:'Needs Keyar',done:'Done',idle:'Between tasks',queued:'Up next',paused:'Paused',built:'Built',checked:'Checked'}
+const VERB={start:'Started',done:'Finished',wait:'Needs Keyar',stop:'Paused',note:'Note',verify:'Checked',reject:'Sent back',release:'Release'}
+const tag=(s)=>`<span class="t ${esc(String(s).toLowerCase().replace(/ /g,'-'))}">${esc(WORD[s]||s)}</span>`
+const IN={timeZone:'Asia/Kolkata'},when=(t)=>t?new Date(t).toLocaleString('en-IN',{...IN,day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):''
+const dur=(m)=>m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60} min`,ago=(t)=>{const m=Math.max(0,Math.round((Date.now()-Date.parse(t))/60000));return m<1?'just now':m<60?`${m} min ago`:m<1440?`${Math.round(m/60)} h ago`:`${Math.round(m/1440)} days ago`}
+const TABS=[['overview','Overview'],['agents','Agents'],['screens','Screens'],['releases','Releases'],['timeline','Timeline']]
+let D=null,tab=TABS.some(([k])=>k===location.hash.slice(1))?location.hash.slice(1):'overview',filter='all',open=new Set()
+const V={
+ overview:(d)=>(d.waiting.length?`<section class="s need"><h2>Waiting for Keyar (${d.waiting.length})</h2>${d.waiting.map((w)=>`<div class="q"><b>${esc(w.title)}</b>${esc(w.ask)}<div class="sm">${esc(w.agent)}, ${esc(ago(w.at))}</div></div>`).join('')}</section>`:'')
+  +`<section class="s"><h2>Phases</h2>${d.phases.map((p)=>`<div class="ph"><span>${p.id}. ${esc(p.name)}</span><div class="bar"><i style="width:${p.total?p.done/p.total*100:0}%"></i></div><span>${p.done}/${p.total}</span></div>`).join('')}</section>`
+  +`<section class="s"><h2>Working now</h2>${d.agents.filter((a)=>a.status==='working').map((a)=>a.items.filter((i)=>i.state==='working').map((i)=>`<div class="q"><b>${esc(i.title)}</b>${i.text?esc(i.text):''}<div class="sm">${esc(a.name)}, started ${esc(ago(i.since))}</div></div>`).join('')).join('')||'<p class="sm" style="margin:0">No agent is working at the moment.</p>'}</section>`
+  +`<section class="s"><h2>Latest</h2>${d.log.slice(0,12).map(L).join('')||'<p class="sm" style="margin:0">Nothing yet. Work starts with phase 0.</p>'}</section>`,
+ agents:(d)=>F(['all','All'],['working','Working'],['waiting','Needs Keyar'],['idle','Between tasks'],['done','Done'],['queued','Up next'])+`<div class="grid">${d.agents.filter((a)=>filter==='all'||a.status===filter).map((a)=>{const now=a.items.filter((i)=>i.state==='working'),ask=a.items.filter((i)=>i.state==='waiting');return`<article class="c"><div class="h"><div><h3>${esc(a.name)}</h3><p class="sm">Agent ${esc(a.id.slice(1))}. ${esc(a.role)}</p></div>${tag(a.status)}</div><div class="ph" style="grid-template-columns:1fr auto;min-height:0"><div class="bar"><i style="width:${a.percent}%"></i></div><span>${a.done}/${a.total}</span></div>${now.map((i)=>`<p class="doing"><b>${esc(i.title)}</b>${i.text?'<br>'+esc(i.text):''}</p>`).join('')}${ask.map((i)=>`<p class="ask"><b>${esc(i.title)}</b><br>${esc(i.ask)}</p>`).join('')}${a.minutes?`<p class="sm">Worked ${dur(a.minutes)}</p>`:''}<details data-k="${esc(a.id)}"${open.has(a.id)?' open':''}><summary>All tasks</summary><ul>${a.items.map((i)=>`<li><span>${esc(i.title)}</span>${tag(i.state)}${i.state==='done'||i.state==='paused'?`<span class="sm">${esc(i.text||'')}${i.last?` ${esc(when(i.last))}`:''}</span>`:''}</li>`).join('')}</ul></details></article>`}).join('')||'<div class="s">No agents here right now.</div>'}</div>`,
+ screens:(d)=>`<p class="sm" style="margin:0 0 12px">Built: the agent has finished it. Checked: compared with the design and the web app by the quality agent.</p>`+[...new Set(d.screens.map((s)=>s.group))].map((g)=>`<section class="s"><h2>${esc(g)}</h2><ul>${d.screens.filter((s)=>s.group===g).map((s)=>`<li><span>${esc(s.title)}</span>${tag(s.state)}</li>`).join('')}</ul></section>`).join(''),
+ releases:(d)=>`<div class="grid">${d.releases.map((r)=>`<article class="c"><div class="h"><div><h3>${esc(r.name)}</h3><p class="sm">${esc(r.where)}</p></div>${r.state==='Not started'?`<span class="t queued">Not started</span>`:tag(r.state)}</div>${r.text?`<p>${esc(r.text)}</p>`:''}${r.at?`<p class="sm">${esc(when(r.at))}</p>`:''}</article>`).join('')}</div>`,
+ timeline:(d)=>`<section class="s"><h2>Work by hour, Indian time</h2><div class="key"><span><i style="background:var(--cobalt)"></i>Agents working</span><span><i style="background:var(--orange)"></i>Only waiting for Keyar</span></div>${d.timeline.map((x)=>{const m=new Map(x.hours.map((h)=>[h.hour,h])),w=x.hours.reduce((a,h)=>a+h.work,0);return`<div class="day"><b>${esc(new Date(x.date+'T12:00:00+05:30').toLocaleDateString('en-IN',{...IN,weekday:'short',day:'numeric',month:'short'}))}</b> <span class="sm">${dur(w)} of work</span><div class="hrs" role="img" aria-label="${dur(w)} of work on this day">${Array.from({length:24},(_,h)=>{const c=m.get(h),o=c?Math.min(c.wait,60-c.work):0;return`<div title="${h}:00${c?`, ${c.work} min, ${c.agents.length} agents`:''}">${c?`<i style="height:${o/60*100}%;background:var(--orange)"></i><i style="height:${c.work/60*100}%;background:var(--cobalt)"></i>`:''}</div>`}).join('')}</div><div class="ax"><span>12 am</span><span>6 am</span><span>12 pm</span><span>6 pm</span><span>12 am</span></div></div>`}).join('')||'<p class="sm" style="margin:0">No work recorded yet.</p>'}</section><section class="s"><h2>Everything, newest first</h2>${d.log.map(L).join('')||'<p class="sm" style="margin:0">Nothing yet.</p>'}</section>`}
+const L=(e)=>`<div class="log"><span class="sm">${esc(when(e.at))}</span><div><b>${esc(VERB[e.do]||e.do)}: ${esc(e.title)}</b>${e.text?'<br>'+esc(e.text):''}<div class="sm">${esc(e.agent)}</div></div></div>`
+const F=(...o)=>`<div class="f">${o.map(([k,n])=>`<button data-f="${k}" aria-pressed="${filter===k}">${n}</button>`).join('')}</div>`
+function draw(){if(!D)return;const d=D,w=d.agents.filter((a)=>a.status==='working').length
+ $('name').textContent=d.project;$('tag').textContent=d.tagline;$('pct').textContent=d.percent
+ $('facts').innerHTML=[[`${d.tasksDone}/${d.tasksTotal}`,'tasks done'],[`${d.screensChecked}/${d.screensTotal}`,'screens checked'],[w,w===1?'agent working':'agents working'],[d.waiting.length,'waiting for Keyar']].map(([b,t])=>`<div><b>${b}</b>${t}</div>`).join('')
+ $('tabs').innerHTML=TABS.map(([k,n])=>`<button role="tab" id="t-${k}" data-t="${k}" aria-selected="${tab===k}">${n}${k==='overview'&&d.waiting.length?`<i>${d.waiting.length}</i>`:''}</button>`).join('')
+ $('main').innerHTML=V[tab](d);$('upd').textContent=`Last update ${when(d.updatedAt)}, Indian time (${ago(d.updatedAt)}).`}
+async function load(){try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const n=await r.json();const changed=!D||n.updatedAt!==D.updatedAt;D=n;$('err').classList.add('hid');if(changed)draw();else $('upd').textContent=`Last update ${when(D.updatedAt)}, Indian time (${ago(D.updatedAt)}).`}catch{$('err').firstElementChild.textContent=D?'Could not refresh. Showing the last status.':'The status could not be loaded. Try Refresh.';$('err').classList.remove('hid')}}
+document.addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.t){tab=b.dataset.t;history.replaceState(null,'','#'+tab);draw();$('t-'+tab).focus()}if(b.dataset.f){filter=b.dataset.f;draw()}})
+document.addEventListener('toggle',(e)=>{const k=e.target.dataset?.k;if(k)e.target.open?open.add(k):open.delete(k)},true)
+$('refresh').onclick=load;$('share').onclick=async()=>{const u=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);$('share').textContent='Link copied';setTimeout(()=>$('share').textContent='Share link',2000)}}catch{}}
+load();setInterval(()=>{if(!document.hidden)load()},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()})
+</script>
+</body>
+</html>
