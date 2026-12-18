@@ -22,3 +22,8 @@
 {"at":"2026-12-18T02:44:24.512Z","do":"start","task":"a4-kit","text":"Building design kit, loading states, and SVG charts from tokens.json"}
 {"at":"2026-12-18T02:44:24.731Z","do":"start","task":"a10-spike","text":"Building /embed pages and locked WebView spike for 3-D replay and film"}
 {"at":"2026-12-18T02:44:24.939Z","do":"start","task":"a11-ci","text":"Setting up GitHub Actions CI, version sync, and config.json update checks"}
+{"at":"2026-12-18T02:47:58.913Z","do":"start","task":"a3-shared"}
+{"at":"2026-12-18T02:50:20.131Z","do":"done","task":"a3-shared","text":"Configured Metro watchFolders, Jest/TS @shared/* aliases, shared.d.ts; npm run check passed (3 suites, 8 tests)."}
+{"at":"2026-12-18T02:50:20.367Z","do":"start","task":"a3-data"}
+{"at":"2026-12-18T02:53:54.206Z","do":"done","task":"a11-ci","text":"Added mobile CI workflow, version sync and repo scan scripts, changelog, and src/version module. Verified npm run check (tsc, eslint, 19/19 jest tests), npm audit, YAML check, and repo scan clean."}
+{"at":"2026-12-18T02:55:33.467Z","do":"start","task":"a12-harness","text":"Setting up mobile unit test helpers, Maestro E2E flows, and synthetic test fixture plan"}
