@@ -15,3 +15,5 @@
 {"at":"2026-12-18T02:07:45.409Z","do":"wait","task":"a2-comments","text":"Waiting for Keyar approval to apply comments and notifications migration to live DB"}
 {"at":"2026-12-18T02:13:42.407Z","do":"start","task":"a2-comments"}
 {"at":"2026-12-18T02:13:43.588Z","do":"done","task":"a2-comments","text":"Applied comments/notifications and oauth_state_nonces migrations with Keyar approval; verified SELECT-only RLS and backfilled 76 notifications and 16 comments"}
+{"at":"2026-12-18T02:14:53.733Z","do":"start","task":"a2-push"}
+{"at":"2026-12-18T02:22:09.915Z","do":"done","task":"a2-push","text":"Added device_tokens migration, push-device endpoint, FCM v1 sender, and notify hook. Checked: 30/30 unit tests (push, account-delete, oauth-return, replay) and npm run build passed."}
