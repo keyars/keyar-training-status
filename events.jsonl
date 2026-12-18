@@ -7,3 +7,5 @@
 {"at":"2026-12-18T01:51:36.306Z","do":"done","task":"a2-config","text":"Added config.json, AASA, assetlinks.json and Netlify headers; JSON validated and npm run build emitted all 3 files in dist/ (placeholders await Apple/Play IDs)"}
 {"at":"2026-12-18T01:52:31.157Z","do":"start","task":"a2-return"}
 {"at":"2026-12-18T01:54:41.991Z","do":"done","task":"a2-return","text":"Added signed client=app return and single-use state nonces for Strava/Garmin; 12/12 unit tests (replay + oauth-return) and npm run build passed"}
+{"at":"2026-12-18T01:58:28.433Z","do":"start","task":"a2-rules"}
+{"at":"2026-12-18T01:58:28.898Z","do":"done","task":"a2-rules","text":"Trainer account confirmed and 26 profile column grants verified against app code"}
