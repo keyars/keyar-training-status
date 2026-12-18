@@ -9,3 +9,7 @@
 {"at":"2026-12-18T01:54:41.991Z","do":"done","task":"a2-return","text":"Added signed client=app return and single-use state nonces for Strava/Garmin; 12/12 unit tests (replay + oauth-return) and npm run build passed"}
 {"at":"2026-12-18T01:58:28.433Z","do":"start","task":"a2-rules"}
 {"at":"2026-12-18T01:58:28.898Z","do":"done","task":"a2-rules","text":"Trainer account confirmed and 26 profile column grants verified against app code"}
+{"at":"2026-12-18T02:00:12.108Z","do":"start","task":"a2-delete"}
+{"at":"2026-12-18T02:06:16.969Z","do":"done","task":"a2-delete","text":"Added account-delete function and shared deleteAccount helper used by coach-athletes; 20/20 unit tests and npm run build passed"}
+{"at":"2026-12-18T02:06:25.768Z","do":"start","task":"a2-comments"}
+{"at":"2026-12-18T02:07:45.409Z","do":"wait","task":"a2-comments","text":"Waiting for Keyar approval to apply comments and notifications migration to live DB"}
