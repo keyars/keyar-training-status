@@ -18,3 +18,7 @@
 {"at":"2026-12-18T02:14:53.733Z","do":"start","task":"a2-push"}
 {"at":"2026-12-18T02:22:09.915Z","do":"done","task":"a2-push","text":"Added device_tokens migration, push-device endpoint, FCM v1 sender, and notify hook. Checked: 30/30 unit tests (push, account-delete, oauth-return, replay) and npm run build passed."}
 {"at":"2026-12-18T02:41:13.725Z","do":"done","task":"a3-project","text":"RN 0.89.1 CLI (New Arch + Hermes, TS strict) with dev/staging/prod builds, light mode, and Barlow fonts. Passed npm run check (4/4 tests), iOS Simulator Debug xcodebuild, Android assembleDevDebug APK, and root web vite build."}
+{"at":"2026-12-18T02:44:24.297Z","do":"start","task":"a3-shared","text":"Sharing src/lib and extracting src/api/core.js for web and app"}
+{"at":"2026-12-18T02:44:24.512Z","do":"start","task":"a4-kit","text":"Building design kit, loading states, and SVG charts from tokens.json"}
+{"at":"2026-12-18T02:44:24.731Z","do":"start","task":"a10-spike","text":"Building /embed pages and locked WebView spike for 3-D replay and film"}
+{"at":"2026-12-18T02:44:24.939Z","do":"start","task":"a11-ci","text":"Setting up GitHub Actions CI, version sync, and config.json update checks"}
