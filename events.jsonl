@@ -43,3 +43,6 @@
 {"at":"2026-12-18T03:09:48.803Z","do":"start","task":"a3-nav"}
 {"at":"2026-12-18T03:20:17.123Z","do":"done","task":"a3-nav","text":"Wired runner/coach navigation, all 40 SCREENS.md placeholders, view-only & offline shell, and BootSplash startup; mobile/app npm run check passed (tsc 0 errors, eslint 0 warnings, 16/16 suites, 100/100 tests)."}
 {"at":"2026-12-18T03:21:46.237Z","do":"start","task":"a11-links","text":"Implementing universal link and push route map with pending-link sign-in flow"}
+{"at":"2026-12-18T03:22:35.924Z","do":"start","task":"a11-links"}
+{"at":"2026-12-18T03:30:20.025Z","do":"done","task":"a11-links","text":"Canonical link map (PUSH.md §5), 10m pending link store, runtime Linking bridge, iOS/Android link config. Verified: npm ci && npm run check (tsc/eslint 0 errors, Jest 17/17 suites, 197/197 tests), plutil & xmllint OK."}
+{"at":"2026-12-18T03:31:54.176Z","do":"start","task":"a1-gate1","text":"Verifying clean iOS Simulator and Android Emulator builds and boot for Phase 1 Gate"}
