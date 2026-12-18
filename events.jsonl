@@ -40,3 +40,6 @@
 {"at":"2026-12-18T03:05:21.887Z","do":"done","task":"a4-states","text":"Built states/ (SkeletonBlock w/ Reduce Motion, SkeletonPage 8s hint, RefreshBar, EmptyState, SectionError, FullError, NotAllowedState) + states.test.tsx. Verified with npm run check (25/25 tests)."}
 {"at":"2026-12-18T03:05:22.097Z","do":"start","task":"a4-charts"}
 {"at":"2026-12-18T03:05:22.308Z","do":"done","task":"a4-charts","text":"Built native SVG charts/ (BarChart, LineChart, StackedBarChart, HeatMap, DonutChart, ScrubChart w/ spoken summaries) + charts.test.tsx. Verified with npm run check (25/25 tests)."}
+{"at":"2026-12-18T03:09:48.803Z","do":"start","task":"a3-nav"}
+{"at":"2026-12-18T03:20:17.123Z","do":"done","task":"a3-nav","text":"Wired runner/coach navigation, all 40 SCREENS.md placeholders, view-only & offline shell, and BootSplash startup; mobile/app npm run check passed (tsc 0 errors, eslint 0 warnings, 16/16 suites, 100/100 tests)."}
+{"at":"2026-12-18T03:21:46.237Z","do":"start","task":"a11-links","text":"Implementing universal link and push route map with pending-link sign-in flow"}
