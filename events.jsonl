@@ -13,3 +13,5 @@
 {"at":"2026-12-18T02:06:16.969Z","do":"done","task":"a2-delete","text":"Added account-delete function and shared deleteAccount helper used by coach-athletes; 20/20 unit tests and npm run build passed"}
 {"at":"2026-12-18T02:06:25.768Z","do":"start","task":"a2-comments"}
 {"at":"2026-12-18T02:07:45.409Z","do":"wait","task":"a2-comments","text":"Waiting for Keyar approval to apply comments and notifications migration to live DB"}
+{"at":"2026-12-18T02:13:42.407Z","do":"start","task":"a2-comments"}
+{"at":"2026-12-18T02:13:43.588Z","do":"done","task":"a2-comments","text":"Applied comments/notifications and oauth_state_nonces migrations with Keyar approval; verified SELECT-only RLS and backfilled 76 notifications and 16 comments"}
