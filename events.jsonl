@@ -46,3 +46,4 @@
 {"at":"2026-12-18T03:22:35.924Z","do":"start","task":"a11-links"}
 {"at":"2026-12-18T03:30:20.025Z","do":"done","task":"a11-links","text":"Canonical link map (PUSH.md §5), 10m pending link store, runtime Linking bridge, iOS/Android link config. Verified: npm ci && npm run check (tsc/eslint 0 errors, Jest 17/17 suites, 197/197 tests), plutil & xmllint OK."}
 {"at":"2026-12-18T03:31:54.176Z","do":"start","task":"a1-gate1","text":"Verifying clean iOS Simulator and Android Emulator builds and boot for Phase 1 Gate"}
+{"at":"2026-12-20T09:03:05.463Z","do":"note","task":"a1-gate1","text":"iOS Simulator Debug build succeeded after disk space was freed. Android build running. Keyar accepted Gate 1 on clean boot; live sign-in waits for the test project."}
