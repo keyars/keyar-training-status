@@ -48,3 +48,4 @@
 {"at":"2026-12-18T03:31:54.176Z","do":"start","task":"a1-gate1","text":"Verifying clean iOS Simulator and Android Emulator builds and boot for Phase 1 Gate"}
 {"at":"2026-12-20T09:03:05.463Z","do":"note","task":"a1-gate1","text":"iOS Simulator Debug build succeeded after disk space was freed. Android build running. Keyar accepted Gate 1 on clean boot; live sign-in waits for the test project."}
 {"at":"2026-12-20T09:23:09.549Z","do":"note","task":"a1-gate1","text":"iOS app launches on the simulator and shows Sign in. Android crashed at start: NDK pinned to 27.1 but React Native 0.89 needs 28.2. Pin fixed, clean Android rebuild running."}
+{"at":"2026-12-20T09:39:02.684Z","do":"done","task":"a1-gate1","text":"iOS Simulator and Android Emulator Debug builds launch to Sign in, no crash. npm run check green (197/197). Fixed Android NDK pin. Live sign-in waits for the test project, as Keyar accepted."}
