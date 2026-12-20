@@ -52,3 +52,9 @@
 {"at":"2026-12-20T10:00:31.796Z","do":"start","task":"s-Calendar"}
 {"at":"2026-12-20T10:00:33.562Z","do":"start","task":"s-Main"}
 {"at":"2026-12-20T10:00:34.927Z","do":"start","task":"s-Squad"}
+{"at":"2026-12-20T10:00:39.262Z","do":"start","task":"s-SignIn"}
+{"at":"2026-12-20T10:06:26.982Z","do":"done","task":"s-SignIn","text":"npm run check passed: tsc, eslint, jest 19 suites/215 tests. New SignIn tests cover design words, test IDs, validation, wrong details, offline, notice, roles. Visual check on device still to do."}
+{"at":"2026-12-20T10:22:28.801Z","do":"done","task":"s-Squad","text":"npm run check passed: tsc, eslint 0 warnings, jest 19 suites 217 tests incl. new Squad test (words, lib numbers, sort, filters, loading, error, empty, offline). Not yet seen on a device."}
+{"at":"2026-12-20T10:23:26.256Z","do":"done","task":"s-Calendar","text":"npm run check passed: tsc, eslint 0 warnings, jest 214/214 incl. 11 Calendar tests (words, compliance lib parity, week nav, empty, loading, errors, lock, offline). Not yet seen on a device."}
+{"at":"2026-12-20T10:37:38.025Z","do":"done","task":"s-Main","text":"Home built from the approved design with web numbers from shared lib. Typecheck, lint and all 211 tests pass, incl. loading, empty, section error and test IDs."}
+{"at":"2026-12-20T10:45:52.632Z","do":"note","task":"a1-gate2","text":"Review: Sign in matches the design and signs in with demo data; sent back for one fix, the keyboard covers the button. Kit fixes merged: iOS status bar colour, password clearing."}
